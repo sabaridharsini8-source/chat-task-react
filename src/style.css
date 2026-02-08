@@ -1,0 +1,85 @@
+body {
+  background: #e9efe9;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 420px;
+  margin: 40px auto;
+  background: #f6f7f6;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+/* SEARCH BAR */
+.search-box {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 14px;
+}
+
+.search-icon {
+  font-size: 16px;
+  color: gray;
+}
+
+/* CHAT ITEM */
+.chat-item {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 10px; /* GAP BETWEEN MESSAGES */
+}
+
+/* PROFILE IMAGE */
+.avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  margin-right: 12px;
+}
+
+/* MESSAGE CONTENT */
+.chat-content {
+  flex: 1;
+}
+
+.chat-content h4 {
+  margin: 0;
+  font-size: 14px;
+}
+
+.chat-content p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: gray;
+}
+
+/* RIGHT SIDE */
+.chat-right {
+  text-align: right;
+}
+
+.time {
+  font-size: 12px;
+  color: gray;
+}
+
+.star {
+  display: block;
+  margin-top: 6px;
+  color: #3cb371;
+  font-size: 16px;
+}
